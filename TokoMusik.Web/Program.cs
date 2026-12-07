@@ -1,5 +1,9 @@
+// Nama : Billyandre & Sebastian Jordan
+// NIM  : 2481024 | 2481033
+//FinalProjek Toko Musik "Syncora"
 
 using TokoMusik.Web.Data;
+using Microsoft.AspNetCore.StaticFiles;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -44,7 +48,15 @@ if (app.Environment.IsDevelopment())
 }
 
 app.UseHttpsRedirection();
-app.UseStaticFiles();
+
+// Konfigurasi MIME Type untuk gambar WebP
+var contentTypeProvider = new FileExtensionContentTypeProvider();
+contentTypeProvider.Mappings[".webp"] = "image/webp";
+
+app.UseStaticFiles(new StaticFileOptions
+{
+    ContentTypeProvider = contentTypeProvider
+});
 
 app.UseRouting();
 

@@ -1,0 +1,1035 @@
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Data\Koneksi.cs | Baris 23 | return new MySqlConnection(connectionString);
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\DTOs\LoginRequest.cs | Baris 9 | public string Username { get; set; } = string.Empty;
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\DTOs\RegisterRequest.cs | Baris 10 | public string Username { get; set; } = string.Empty;
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Models\AdminDashboardViewModel.cs | Baris 4 | public class AdminDashboardViewModel
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Models\AdminMasterDataViewModel.cs | Baris 6 | public class AdminMasterDataViewModel
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Models\AdminPesananViewModel.cs | Baris 8 | public string Username { get; set; } = "";
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Models\AdminPesananViewModel.cs | Baris 19 | public string Username { get; set; } = "";
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Models\AkunTersimpanViewModel.cs | Baris 6 | public int IdUser { get; set; }
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Models\AkunTersimpanViewModel.cs | Baris 8 | public string Username { get; set; } = string.Empty;
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Models\Class.cs | Baris 11 | public string Username { get; set; } = "";
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Models\Class.cs | Baris 28 | public string Username { get; set; } = "";
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Models\GaransiViewModel.cs | Baris 6 | public class GaransiViewModel
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Models\GaransiViewModel.cs | Baris 8 | public List<GaransiItemViewModel> DaftarGaransi { get; set; } = new();
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Models\GaransiViewModel.cs | Baris 11 | public class GaransiItemViewModel
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Models\GaransiViewModel.cs | Baris 13 | public int IdGaransi { get; set; }
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Models\GaransiViewModel.cs | Baris 26 | public class KlaimGaransiViewModel
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Models\GaransiViewModel.cs | Baris 29 | public int IdGaransi { get; set; }
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Models\GaransiViewModel.cs | Baris 41 | public class TambahGaransiViewModel
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Models\GaransiViewModel.cs | Baris 56 | public List<PilihanDetailGaransiViewModel> DaftarDetailPesanan { get; set; } = new();
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Models\GaransiViewModel.cs | Baris 59 | public class PilihanDetailGaransiViewModel
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Models\GaransiViewModel.cs | Baris 68 | public class UbahStatusGaransiViewModel
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Models\GaransiViewModel.cs | Baris 71 | public int IdGaransi { get; set; }
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Models\InventoryViewModel.cs | Baris 34 | return "Habis";
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Models\InventoryViewModel.cs | Baris 37 | return "Menipis";
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Models\InventoryViewModel.cs | Baris 39 | return "Aman";
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Models\InventoryViewModel.cs | Baris 64 | return "Habis";
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Models\InventoryViewModel.cs | Baris 67 | return "Menipis";
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Models\InventoryViewModel.cs | Baris 69 | return "Aman";
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Models\PesananViewModel.cs | Baris 14 | // Informasi retur pesanan
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Models\PesananViewModel.cs | Baris 15 | public bool MemilikiRetur { get; set; }
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Models\PesananViewModel.cs | Baris 16 | public string? StatusRetur { get; set; }
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Models\PesananViewModel.cs | Baris 33 | // Informasi retur per produk
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Models\PesananViewModel.cs | Baris 34 | public bool MemilikiRetur { get; set; }
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Models\PesananViewModel.cs | Baris 35 | public string? StatusRetur { get; set; }
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Models\PesananViewModel.cs | Baris 50 | public DateTime? BatasRetur { get; set; }
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Models\PesananViewModel.cs | Baris 51 | public bool DapatRetur { get; set; }
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Models\PesananViewModel.cs | Baris 54 | // Informasi retur pada tingkat pesanan
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Models\PesananViewModel.cs | Baris 55 | public bool MemilikiRetur { get; set; }
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Models\PesananViewModel.cs | Baris 56 | public string? StatusRetur { get; set; }
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Models\PesananViewModel.cs | Baris 91 | public class AdminPembayaranViewModel
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Models\PesananViewModel.cs | Baris 95 | public string Username { get; set; } = "";
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Models\PesananViewModel.cs | Baris 105 | public class AdminPembayaranDetailViewModel
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Models\PesananViewModel.cs | Baris 109 | public string Username { get; set; } = "";
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Models\ProfilViewModel.cs | Baris 16 | [Required(ErrorMessage = "Username wajib diisi.")]
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Models\ProfilViewModel.cs | Baris 17 | [StringLength(50, ErrorMessage = "Username maksimal 50 karakter.")]
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Models\ProfilViewModel.cs | Baris 18 | [Display(Name = "Username")]
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Models\ProfilViewModel.cs | Baris 19 | public string Username { get; set; } = string.Empty;
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Models\ReturViewModel.cs | Baris 6 | public class ReturViewModel
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Models\ReturViewModel.cs | Baris 8 | public List<ReturItemViewModel> DaftarRetur { get; set; } = new();
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Models\ReturViewModel.cs | Baris 9 | public List<ProdukReturViewModel> ProdukDapatDiretur { get; set; } = new();
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Models\ReturViewModel.cs | Baris 12 | public class ReturItemViewModel
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Models\ReturViewModel.cs | Baris 14 | public int IdReturn { get; set; }
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Models\ReturViewModel.cs | Baris 16 | public DateTime TanggalReturn { get; set; }
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Models\ReturViewModel.cs | Baris 34 | public class ProdukReturViewModel
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Models\ReturViewModel.cs | Baris 41 | public int JumlahSudahDiretur { get; set; }
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Models\ReturViewModel.cs | Baris 47 | public class AjukanReturViewModel
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Models\ReturViewModel.cs | Baris 52 | [Required(ErrorMessage = "Jumlah retur wajib diisi.")]
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Models\ReturViewModel.cs | Baris 53 | [Range(1, 1000000, ErrorMessage = "Jumlah retur minimal 1.")]
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Models\ReturViewModel.cs | Baris 56 | [Required(ErrorMessage = "Alasan retur wajib diisi.")]
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Models\ReturViewModel.cs | Baris 61 | [Required(ErrorMessage = "Foto bukti retur wajib diunggah.")]
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Models\ReturViewModel.cs | Baris 69 | public class UbahStatusReturViewModel
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Models\ReturViewModel.cs | Baris 72 | public int IdReturn { get; set; }
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Models\UlasanViewModel.cs | Baris 6 | public class UlasanViewModel
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Models\UlasanViewModel.cs | Baris 20 | public class UlasanRiwayatViewModel
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Models\UlasanViewModel.cs | Baris 22 | public int IdUlasan { get; set; }
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Models\UlasanViewModel.cs | Baris 26 | public DateTime TglUlasan { get; set; }
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Models\UlasanViewModel.cs | Baris 29 | public class UlasanHalamanViewModel
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Models\UlasanViewModel.cs | Baris 31 | public List<UlasanViewModel> ProdukBelumDiulas { get; set; } = new();
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Models\UlasanViewModel.cs | Baris 32 | public List<UlasanRiwayatViewModel> RiwayatUlasan { get; set; } = new();
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Models\User.cs | Baris 4 | public class User
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Models\User.cs | Baris 6 | public int IdUser { get; set; }
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Models\User.cs | Baris 8 | public string Username { get; set; } = string.Empty;
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Models\User.cs | Baris 12 | public string Role { get; set; } = "user";
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Admin\Index.cshtml | Baris 15 | return nilai.ToString("C0", budaya);
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Admin\Index.cshtml | Baris 22 | return nilai switch
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Admin\Index.cshtml | Baris 978 | <!-- MANAJEMEN RETUR -->
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Admin\Index.cshtml | Baris 995 | <h3>Manajemen Retur</h3>
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Admin\Index.cshtml | Baris 998 | Lihat pengajuan retur pelanggan, setujui atau tolak
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Admin\Index.cshtml | Baris 1005 | <a asp-controller="AdminRetur"
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Admin\Index.cshtml | Baris 1017 | Kelola Retur
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminDashboard\Index.cshtml | Baris 2 | @model TokoMusik.Web.Models.AdminDashboardViewModel
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminDashboard\Index.cshtml | Baris 604 | <a href="/AdminPembayaran" class="admin-shortcut">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminDashboard\Index.cshtml | Baris 612 | <a href="/AdminPromo" class="admin-shortcut">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminGaransi\Index.cshtml | Baris 2 | @model List<TokoMusik.Web.Models.GaransiItemViewModel>
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminGaransi\Index.cshtml | Baris 5 | ViewData["Title"] = "Manajemen Garansi";
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminGaransi\Index.cshtml | Baris 36 | <h2>Manajemen Garansi</h2>
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminGaransi\Index.cshtml | Baris 37 | <p class="text-muted mb-0">Kelola masa berlaku dan status garansi produk pelanggan.</p>
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminGaransi\Index.cshtml | Baris 39 | <a asp-action="Tambah" class="btn btn-success">+ Tambah Garansi</a>
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminGaransi\Index.cshtml | Baris 52 | <div class="warranty-stat"><small>Garansi Aktif</small><strong>@totalAktif</strong></div>
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminGaransi\Index.cshtml | Baris 53 | <div class="warranty-stat"><small>Garansi Habis</small><strong>@totalHabis</strong></div>
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminGaransi\Index.cshtml | Baris 54 | <div class="warranty-stat"><small>Garansi Diklaim</small><strong>@totalDiklaim</strong></div>
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminGaransi\Index.cshtml | Baris 107 | <input type="hidden" name="idGaransi" value="@item.IdGaransi" />
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminGaransi\Index.cshtml | Baris 121 | <tr><td colspan="9" class="text-center text-muted py-4">Belum ada data garansi.</td></tr>
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminGaransi\Tambah.cshtml | Baris 2 | @model TokoMusik.Web.Models.TambahGaransiViewModel
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminGaransi\Tambah.cshtml | Baris 5 | ViewData["Title"] = "Tambah Garansi";
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminGaransi\Tambah.cshtml | Baris 17 | <a asp-action="Index" class="text-decoration-none" style="color:#24583d;font-weight:650;">? Kembali ke Manajemen Garansi</a>
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminGaransi\Tambah.cshtml | Baris 20 | <h2>Tambah Garansi Produk</h2>
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminGaransi\Tambah.cshtml | Baris 21 | <p class="text-muted">Terbitkan garansi untuk produk dari pesanan yang sudah selesai.</p>
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminGaransi\Tambah.cshtml | Baris 41 | <small class="text-muted">Tidak ada detail pesanan selesai yang belum memiliki garansi.</small>
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminGaransi\Tambah.cshtml | Baris 61 | placeholder="Contoh: Garansi resmi 1 tahun sesuai ketentuan produk."></textarea>
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminGaransi\Tambah.cshtml | Baris 66 | Simpan Garansi
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminInventory\Detail.cshtml | Baris 148 | <a asp-controller="AdminInventory"
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminInventory\Detail.cshtml | Baris 250 | <a asp-controller="AdminInventory"
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminInventory\Index.cshtml | Baris 274 | <a asp-controller="AdminTransaksiStok"
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminInventory\Index.cshtml | Baris 280 | <a asp-controller="AdminTransaksiStok"
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminInventory\Index.cshtml | Baris 286 | <a asp-controller="AdminTransaksiStok"
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminInventory\Index.cshtml | Baris 328 | asp-controller="AdminInventory"
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminInventory\Index.cshtml | Baris 359 | <a asp-controller="AdminInventory"
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminInventory\Index.cshtml | Baris 440 | <a asp-controller="AdminInventory"
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminLaporan\Index.cshtml | Baris 465 | <a asp-controller="AdminDashboard" asp-action="Index" class="report-btn report-btn-primary">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminLaporan\Index.cshtml | Baris 471 | <form asp-controller="AdminLaporan" asp-action="Index" method="get" class="report-filter">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminLaporanInventaris\Index.cshtml | Baris 369 | <a asp-controller="AdminTransaksiStok"
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminLaporanInventaris\Index.cshtml | Baris 385 | asp-controller="AdminLaporanInventaris"
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminLaporanInventaris\Index.cshtml | Baris 411 | <a asp-controller="AdminLaporanInventaris"
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminLaporanInventaris\Index.cshtml | Baris 655 | <a asp-controller="AdminDashboard"
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminMasterData\FormKategori.cshtml | Baris 134 | asp-controller="AdminMasterData"
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminMasterData\FormKategori.cshtml | Baris 148 | <a href="/AdminMasterData/Kategori" class="master-form-button cancel">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminMasterData\FormMerek.cshtml | Baris 134 | asp-controller="AdminMasterData"
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminMasterData\FormMerek.cshtml | Baris 148 | <a href="/AdminMasterData/Merek" class="master-form-button cancel">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminMasterData\Kategori.cshtml | Baris 2 | @model TokoMusik.Web.Models.AdminMasterDataViewModel
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminMasterData\Kategori.cshtml | Baris 214 | <a href="/AdminMasterData/TambahKategori" class="master-button">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminMasterData\Kategori.cshtml | Baris 263 | href="/AdminMasterData/EditKategori/@item.Id"
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminMasterData\Kategori.cshtml | Baris 270 | action="/AdminMasterData/HapusKategori"
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminMasterData\Kategori.cshtml | Baris 271 | onsubmit="return confirm('Hapus kategori ini?')">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminMasterData\Merek.cshtml | Baris 2 | @model TokoMusik.Web.Models.AdminMasterDataViewModel
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminMasterData\Merek.cshtml | Baris 214 | <a href="/AdminMasterData/TambahMerek" class="master-button">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminMasterData\Merek.cshtml | Baris 263 | href="/AdminMasterData/EditMerek/@item.Id"
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminMasterData\Merek.cshtml | Baris 270 | action="/AdminMasterData/HapusMerek"
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminMasterData\Merek.cshtml | Baris 271 | onsubmit="return confirm('Hapus merek ini?')">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminPembayaran\Detail.cshtml | Baris 2 | @model TokoMusik.Web.Models.AdminPembayaranDetailViewModel
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminPembayaran\Detail.cshtml | Baris 22 | <a asp-controller="AdminPembayaran"
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminPembayaran\Detail.cshtml | Baris 50 | <small class="text-secondary">Username</small>
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminPembayaran\Detail.cshtml | Baris 51 | <div>@Model.Username</div>
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminPembayaran\Detail.cshtml | Baris 136 | <form asp-controller="AdminPembayaran"
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminPembayaran\Detail.cshtml | Baris 140 | onsubmit="return confirm('Terima pembayaran ini? Status pesanan akan berubah menjadi dibayar.');">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminPembayaran\Detail.cshtml | Baris 151 | <form asp-controller="AdminPembayaran"
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminPembayaran\Detail.cshtml | Baris 155 | onsubmit="return confirm('Tolak pembayaran ini? Pelanggan harus mengunggah bukti kembali.');">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminPembayaran\Index.cshtml | Baris 2 | @model List<TokoMusik.Web.Models.AdminPembayaranViewModel>
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminPembayaran\Index.cshtml | Baris 68 | @item.Username
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminPembayaran\Index.cshtml | Baris 85 | <a asp-controller="AdminPembayaran"
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminPesanan\Detail.cshtml | Baris 14 | return status switch
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminPesanan\Detail.cshtml | Baris 399 | <span>Username</span>
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminPesanan\Detail.cshtml | Baris 400 | <strong>@@@Model.Username</strong>
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminPesanan\Detail.cshtml | Baris 595 | onsubmit="return confirm('Terima pembayaran ini? Status pesanan akan otomatis berubah menjadi diproses.');">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminPesanan\Detail.cshtml | Baris 611 | onsubmit="return confirm('Tolak pembayaran ini? Pelanggan dapat mengunggah bukti pembayaran kembali.');">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminPesanan\Detail.cshtml | Baris 673 | onsubmit="return confirm('Ubah status pesanan menjadi dikirim?');">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminPesanan\Detail.cshtml | Baris 706 | onsubmit="return confirm('Tandai pesanan ini sebagai selesai?');">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminPesanan\Index.cshtml | Baris 9 | return status switch
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminPesanan\Index.cshtml | Baris 26 | return status switch
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminPesanan\Index.cshtml | Baris 427 | <small>@@@item.Username</small>
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminProduk\Index.cshtml | Baris 464 | onsubmit="return confirm('Nonaktifkan produk ini?')">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminProduk\Index.cshtml | Baris 479 | onsubmit="return confirm('Aktifkan kembali produk ini?')">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminPromo\Index.cshtml | Baris 91 | onsubmit="return confirm('Nonaktifkan promo ini?')">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 2 | @model List<TokoMusik.Web.Models.ReturItemViewModel>
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 5 | ViewData["Title"] = "Manajemen Retur";
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 7 | var daftarRetur = Model ?? new List<TokoMusik.Web.Models.ReturItemViewModel>();
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 9 | var totalDiajukan = daftarRetur.Count(x => x.Status == "diajukan");
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 10 | var totalDisetujui = daftarRetur.Count(x => x.Status == "disetujui");
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 11 | var totalDitolak = daftarRetur.Count(x => x.Status == "ditolak");
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 12 | var totalSelesai = daftarRetur.Count(x => x.Status == "selesai");
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 19 | .admin-return-page {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 26 | .return-heading {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 35 | .return-heading-content {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 41 | .return-heading-icon {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 53 | .return-heading-icon svg {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 58 | .return-heading h2 {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 65 | .return-heading p {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 71 | .return-back-button {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 87 | .return-back-button:hover {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 93 | .return-back-button svg {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 98 | .return-alert {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 105 | .return-stat-grid {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 112 | .return-stat {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 123 | .return-stat:hover {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 128 | .return-stat-top {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 136 | .return-stat-label {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 142 | .return-stat-icon {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 151 | .return-stat-icon svg {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 156 | .return-stat strong {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 164 | .stat-pending .return-stat-icon {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 169 | .stat-approved .return-stat-icon {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 174 | .stat-rejected .return-stat-icon {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 179 | .stat-completed .return-stat-icon {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 184 | .return-panel {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 192 | .return-panel-heading {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 201 | .return-panel-heading h5 {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 208 | .return-panel-heading p {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 214 | .return-total-label {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 223 | .return-filter {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 234 | .return-filter .form-control,
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 235 | .return-filter .form-select {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 245 | .return-filter .form-control:focus,
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 246 | .return-filter .form-select:focus {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 251 | .return-filter .form-control::placeholder {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 255 | .return-filter-button,
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 256 | .return-reset-button {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 270 | .return-filter-button {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 276 | .return-filter-button:hover {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 282 | .return-reset-button {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 288 | .return-reset-button:hover {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 293 | .return-filter-button svg,
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 294 | .return-reset-button svg {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 299 | .return-table-wrap {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 306 | .return-table {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 313 | .return-table thead th {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 325 | .return-table tbody td {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 333 | .return-table tbody tr:last-child td {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 337 | .return-table tbody tr {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 341 | .return-table tbody tr:hover {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 345 | .return-date {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 351 | .return-customer {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 356 | .return-order {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 362 | .return-product-name {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 370 | .return-product-code {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 375 | .return-quantity {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 387 | .return-reason {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 395 | .return-photo {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 406 | .return-photo:hover {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 411 | .return-photo svg {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 416 | .return-no-photo {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 421 | .return-badge {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 452 | .return-status-form {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 459 | .return-status {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 471 | .return-action {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 488 | .return-action:hover {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 493 | .return-action svg {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 575 | .return-empty {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 580 | .return-empty-icon {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 592 | .return-empty-icon svg {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 597 | .return-empty strong {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 604 | .return-empty span {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 610 | .return-stat-grid {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 614 | .return-filter {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 618 | .return-filter .return-search {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 624 | .admin-return-page {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 629 | .return-heading {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 633 | .return-heading h2 {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 637 | .return-heading-icon {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 643 | .return-back-button {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 647 | .return-stat-grid {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 651 | .return-stat {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 655 | .return-stat strong {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 659 | .return-stat-label {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 663 | .return-stat-icon {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 668 | .return-panel {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 672 | .return-filter {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 677 | .return-filter .return-search {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 681 | .return-filter-button,
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 682 | .return-reset-button {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 686 | .return-panel-heading {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 692 | <div class="admin-return-page">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 694 | <div class="return-heading">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 695 | <div class="return-heading-content">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 696 | <div class="return-heading-icon">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 705 | <h2>Manajemen Retur</h2>
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 706 | <p>Kelola pengajuan pengembalian dan pemeriksaan barang retur pelanggan.</p>
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 712 | class="return-back-button">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 723 | <div class="alert alert-success return-alert">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 730 | <div class="alert alert-danger return-alert">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 735 | <div class="return-stat-grid">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 737 | <div class="return-stat stat-pending">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 738 | <div class="return-stat-top">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 739 | <span class="return-stat-label">Menunggu Tindakan</span>
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 740 | <span class="return-stat-icon">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 751 | <div class="return-stat stat-approved">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 752 | <div class="return-stat-top">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 753 | <span class="return-stat-label">Disetujui</span>
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 754 | <span class="return-stat-icon">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 765 | <div class="return-stat stat-rejected">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 766 | <div class="return-stat-top">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 767 | <span class="return-stat-label">Ditolak</span>
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 768 | <span class="return-stat-icon">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 779 | <div class="return-stat stat-completed">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 780 | <div class="return-stat-top">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 781 | <span class="return-stat-label">Selesai</span>
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 782 | <span class="return-stat-icon">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 795 | <div class="return-panel">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 797 | <div class="return-panel-heading">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 799 | <h5>Daftar Pengajuan Retur</h5>
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 803 | <span class="return-total-label">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 804 | @daftarRetur.Count Data Retur
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 808 | <form method="get" class="return-filter">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 810 | <div class="return-search">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 839 | <button type="submit" class="return-filter-button">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 849 | <a asp-action="Index" class="return-reset-button">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 861 | <div class="return-table-wrap">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 862 | <table class="return-table">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 879 | @if (daftarRetur.Any())
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 881 | @foreach (var item in daftarRetur)
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 886 | <span class="return-date">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 888 | ?? item.TanggalReturn.ToString("dd/MM/yyyy"))
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 893 | <span class="return-customer">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 899 | <span class="return-order">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 905 | <span class="return-product-name">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 908 | <span class="return-product-code">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 914 | <span class="return-quantity">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 920 | <div class="return-reason">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 931 | class="return-photo">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 944 | <span class="return-no-photo">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 951 | <span class="return-badge status-@item.Status">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 961 | class="return-status-form">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 966 | name="idReturn"
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 967 | value="@item.IdReturn" />
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 969 | <select name="status" class="return-status">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 974 | <button type="submit" class="return-action">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 989 | name="idReturn"
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 990 | value="@item.IdReturn" />
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 1006 | id="layak-@item.IdReturn" />
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 1009 | for="layak-@item.IdReturn">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 1031 | class="return-action"
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 1032 | onclick="return confirm('Pastikan barang retur sudah diterima dan diperiksa. Lanjutkan?');">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 1094 | <td colspan="9" class="return-empty">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 1095 | <div class="return-empty-icon">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 1104 | <strong>Belum Ada Data Retur</strong>
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminRetur\Index.cshtml | Baris 1106 | Pengajuan retur pelanggan akan ditampilkan di bagian ini.
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminSupplier\Index.cshtml | Baris 208 | <a asp-controller="AdminSupplier"
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminSupplier\Index.cshtml | Baris 249 | <form method="get" asp-controller="AdminSupplier" asp-action="Index">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminSupplier\Index.cshtml | Baris 260 | <a asp-controller="AdminSupplier"
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminSupplier\Index.cshtml | Baris 307 | <a asp-controller="AdminSupplier"
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminSupplier\Index.cshtml | Baris 314 | <a asp-controller="AdminSupplier"
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminSupplier\Index.cshtml | Baris 321 | <form asp-controller="AdminSupplier"
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminSupplier\Index.cshtml | Baris 325 | onsubmit="return confirm('Yakin ingin menghapus supplier ini?');">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminTarifPengiriman\Index.cshtml | Baris 233 | onsubmit="return confirm('Nonaktifkan tarif ini?');">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\AdminTransaksiStok\Riwayat.cshtml | Baris 308 | <a asp-controller="AdminInventory"
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Alamat\Index.cshtml | Baris 667 | onsubmit="return confirm('Yakin ingin menghapus alamat ini?');">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Auth\Login.cshtml | Baris 32 | <label asp-for="Username">Username</label>
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Auth\Login.cshtml | Baris 33 | <input asp-for="Username"
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Auth\Login.cshtml | Baris 35 | placeholder="Masukkan username" />
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Auth\Login.cshtml | Baris 36 | <span asp-validation-for="Username"
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Auth\PilihAkun.cshtml | Baris 136 | var inisial = string.IsNullOrWhiteSpace(akun.Username)
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Auth\PilihAkun.cshtml | Baris 138 | : akun.Username.Substring(0, 1).ToUpper();
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Auth\PilihAkun.cshtml | Baris 162 | ? akun.Username
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Auth\PilihAkun.cshtml | Baris 166 | <span>@@@akun.Username · @akun.Role</span>
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Auth\PilihAkun.cshtml | Baris 176 | name="idUser"
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Auth\PilihAkun.cshtml | Baris 177 | value="@akun.IdUser" />
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Auth\Register.cshtml | Baris 34 | <label asp-for="Username">Username</label>
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Auth\Register.cshtml | Baris 35 | <input asp-for="Username"
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Auth\Register.cshtml | Baris 37 | placeholder="Buat username" />
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Auth\Register.cshtml | Baris 38 | <span asp-validation-for="Username"
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Checkout\Index.cshtml | Baris 18 | return Url.Content("~/images/no-image.png");
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Checkout\Index.cshtml | Baris 24 | return foto;
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Checkout\Index.cshtml | Baris 27 | return foto;
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Checkout\Index.cshtml | Baris 30 | return "/" + foto;
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Checkout\Index.cshtml | Baris 32 | return Url.Content("~/uploads/produk/" + foto);
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Garansi\Index.cshtml | Baris 2 | @model TokoMusik.Web.Models.GaransiViewModel
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Garansi\Index.cshtml | Baris 5 | ViewData["Title"] = "Garansi Saya";
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Garansi\Index.cshtml | Baris 28 | <h2>Garansi Saya</h2>
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Garansi\Index.cshtml | Baris 29 | <p class="text-muted">Informasi masa perlindungan dan status garansi produk yang kamu beli di Syncora.</p>
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Garansi\Index.cshtml | Baris 42 | @if (Model.DaftarGaransi.Any())
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Garansi\Index.cshtml | Baris 51 | <th>Mulai Garansi</th>
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Garansi\Index.cshtml | Baris 52 | <th>Akhir Garansi</th>
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Garansi\Index.cshtml | Baris 59 | @foreach (var item in Model.DaftarGaransi)
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Garansi\Index.cshtml | Baris 77 | <a asp-action="Klaim" asp-route-id="@item.IdGaransi" class="warranty-btn">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Garansi\Index.cshtml | Baris 95 | <h5 class="fw-bold">Belum Ada Garansi</h5>
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Garansi\Index.cshtml | Baris 96 | <p class="text-muted mb-0">Garansi produk yang sudah diterbitkan akan muncul di halaman ini.</p>
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Garansi\Klaim.cshtml | Baris 2 | @model TokoMusik.Web.Models.KlaimGaransiViewModel
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Garansi\Klaim.cshtml | Baris 5 | ViewData["Title"] = "Klaim Garansi";
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Garansi\Klaim.cshtml | Baris 19 | <a asp-action="Index" class="text-decoration-none" style="color:#24583d;font-weight:650;">? Kembali ke Garansi Saya</a>
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Garansi\Klaim.cshtml | Baris 22 | <h2>Ajukan Klaim Garansi</h2>
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Garansi\Klaim.cshtml | Baris 38 | <input asp-for="IdGaransi" type="hidden" />
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Garansi\Klaim.cshtml | Baris 49 | Setelah dikirim, status garansi akan berubah menjadi diklaim. Hubungi admin Syncora untuk tindak lanjut klaim.
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Home\Index.cshtml | Baris 827 | return String(value ?? "").replace(/[&<>"']/g, function (char) {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Home\Index.cshtml | Baris 836 | return entities[char];
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Home\Index.cshtml | Baris 843 | return item[key];
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Home\Index.cshtml | Baris 847 | return "";
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Home\Index.cshtml | Baris 854 | return "Harga belum tersedia";
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Home\Index.cshtml | Baris 857 | return new Intl.NumberFormat("id-ID", {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Home\Index.cshtml | Baris 869 | return fallback;
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Home\Index.cshtml | Baris 875 | return fallback;
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Home\Index.cshtml | Baris 883 | return value;
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Home\Index.cshtml | Baris 898 | return value;
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Home\Index.cshtml | Baris 903 | return "/" + value;
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Home\Index.cshtml | Baris 907 | return "/uploads/produk/" + value;
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Home\Index.cshtml | Baris 919 | return;
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Home\Index.cshtml | Baris 931 | return `
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Home\Index.cshtml | Baris 971 | return response.json();
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Keranjang\Index.cshtml | Baris 18 | return Url.Content("~/images/no-image.png");
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Keranjang\Index.cshtml | Baris 24 | return foto;
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Keranjang\Index.cshtml | Baris 27 | return foto;
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Keranjang\Index.cshtml | Baris 30 | return "/" + foto;
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Keranjang\Index.cshtml | Baris 32 | return Url.Content("~/uploads/produk/" + foto);
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Keranjang\Index.cshtml | Baris 870 | onsubmit="return confirm('Hapus produk ini dari keranjang?');">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Keranjang\Index.cshtml | Baris 964 | onsubmit="return confirm('Apakah kamu yakin ingin mengosongkan seluruh keranjang?');">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Keranjang\Index.cshtml | Baris 1000 | return;
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Keranjang\Index.cshtml | Baris 1004 | return new Intl.NumberFormat("id-ID", {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Detail.cshtml | Baris 6 | bool memilikiRetur = Model.MemilikiRetur;
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Detail.cshtml | Baris 8 | var detailIdsDalamMasaTungguRetur =
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Detail.cshtml | Baris 9 | ViewBag.DetailIdsDalamMasaTungguRetur as HashSet<int>
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Detail.cshtml | Baris 12 | var detailIdsBolehAjukanRetur =
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Detail.cshtml | Baris 13 | ViewBag.DetailIdsBolehAjukanRetur as HashSet<int>
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Detail.cshtml | Baris 17 | !memilikiRetur &&
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Detail.cshtml | Baris 36 | return status switch
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Detail.cshtml | Baris 50 | return status switch
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Detail.cshtml | Baris 62 | string StatusReturText(string? status)
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Detail.cshtml | Baris 64 | return (status ?? "").Trim().ToLowerInvariant() switch
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Detail.cshtml | Baris 67 | "disetujui" => "Retur Disetujui",
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Detail.cshtml | Baris 68 | "ditolak" => "Retur Ditolak",
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Detail.cshtml | Baris 69 | "selesai" => "Retur Selesai",
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Detail.cshtml | Baris 74 | string StatusReturClass(string? status)
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Detail.cshtml | Baris 76 | return (status ?? "").Trim().ToLowerInvariant() switch
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Detail.cshtml | Baris 78 | "diajukan" => "return-pending",
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Detail.cshtml | Baris 79 | "disetujui" => "return-approved",
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Detail.cshtml | Baris 80 | "ditolak" => "return-rejected",
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Detail.cshtml | Baris 81 | "selesai" => "return-completed",
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Detail.cshtml | Baris 82 | _ => "return-neutral"
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Detail.cshtml | Baris 89 | return Url.Content("~/images/no-image.png");
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Detail.cshtml | Baris 94 | return foto;
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Detail.cshtml | Baris 98 | return foto;
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Detail.cshtml | Baris 101 | return Url.Content("~/" + foto);
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Detail.cshtml | Baris 103 | return Url.Content("~/uploads/produk/" + foto);
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Detail.cshtml | Baris 275 | .return-status-panel {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Detail.cshtml | Baris 286 | .return-status-icon {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Detail.cshtml | Baris 298 | .return-status-icon svg {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Detail.cshtml | Baris 308 | .return-status-content {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Detail.cshtml | Baris 313 | .return-status-content h5 {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Detail.cshtml | Baris 320 | .return-status-content p {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Detail.cshtml | Baris 327 | .return-status-badge {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Detail.cshtml | Baris 340 | .return-status-badge::before {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Detail.cshtml | Baris 349 | .return-pending {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Detail.cshtml | Baris 354 | .return-approved {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Detail.cshtml | Baris 359 | .return-rejected {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Detail.cshtml | Baris 364 | .return-completed {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Detail.cshtml | Baris 369 | .return-neutral {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Detail.cshtml | Baris 374 | .produk-return-status {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Detail.cshtml | Baris 474 | .retur-action {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Detail.cshtml | Baris 482 | .btn-retur {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Detail.cshtml | Baris 500 | .btn-retur:hover {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Detail.cshtml | Baris 508 | .btn-retur svg {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Detail.cshtml | Baris 518 | .retur-action small {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Detail.cshtml | Baris 524 | .retur-info {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Detail.cshtml | Baris 530 | .retur-cooldown-info {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Detail.cshtml | Baris 782 | .retur-action {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Detail.cshtml | Baris 788 | .retur-action small {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Detail.cshtml | Baris 792 | .return-status-panel {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Detail.cshtml | Baris 811 | .btn-retur {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Detail.cshtml | Baris 819 | .return-status-panel {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Detail.cshtml | Baris 823 | .return-status-icon {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Detail.cshtml | Baris 877 | @if (memilikiRetur && !string.IsNullOrWhiteSpace(Model.StatusRetur))
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Detail.cshtml | Baris 879 | <div class="return-status-panel">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Detail.cshtml | Baris 880 | <div class="return-status-icon">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Detail.cshtml | Baris 888 | <div class="return-status-content">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Detail.cshtml | Baris 889 | <h5>Pengajuan Retur Pesanan</h5>
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Detail.cshtml | Baris 891 | <span class="return-status-badge @StatusReturClass(Model.StatusRetur)">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Detail.cshtml | Baris 892 | @StatusReturText(Model.StatusRetur)
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Detail.cshtml | Baris 896 | @if (Model.StatusRetur == "diajukan")
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Detail.cshtml | Baris 898 | @:Pengajuan retur sedang menunggu pemeriksaan admin.
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Detail.cshtml | Baris 900 | else if (Model.StatusRetur == "disetujui")
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Detail.cshtml | Baris 902 | @:Pengajuan retur telah disetujui admin dan sedang ditindaklanjuti.
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Detail.cshtml | Baris 904 | else if (Model.StatusRetur == "selesai")
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Detail.cshtml | Baris 906 | @:Proses retur untuk pesanan ini telah selesai.
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Detail.cshtml | Baris 909 | Selama pesanan memiliki pengajuan retur yang belum ditolak,
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Detail.cshtml | Baris 910 | pengajuan retur baru, pembatalan pesanan, dan unggah bukti
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Detail.cshtml | Baris 916 | else if (!string.IsNullOrWhiteSpace(Model.StatusRetur) &&
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Detail.cshtml | Baris 917 | Model.StatusRetur == "ditolak")
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Detail.cshtml | Baris 919 | <div class="return-status-panel">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Detail.cshtml | Baris 920 | <div class="return-status-icon">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Detail.cshtml | Baris 928 | <div class="return-status-content">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Detail.cshtml | Baris 929 | <h5>Pengajuan Retur Sebelumnya Ditolak</h5>
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Detail.cshtml | Baris 931 | <span class="return-status-badge return-rejected">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Detail.cshtml | Baris 932 | Retur Ditolak
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Detail.cshtml | Baris 936 | Pengajuan retur sebelumnya ditolak. Pengajuan ulang hanya
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Detail.cshtml | Baris 1101 | detailIdsDalamMasaTungguRetur.Contains(item.IdDetailPesanan);
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Detail.cshtml | Baris 1103 | bool itemBolehAjukanRetur =
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Detail.cshtml | Baris 1104 | detailIdsBolehAjukanRetur.Contains(item.IdDetailPesanan);
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Detail.cshtml | Baris 1133 | @if (!string.IsNullOrWhiteSpace(item.StatusRetur))
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Detail.cshtml | Baris 1135 | <div class="produk-return-status">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Detail.cshtml | Baris 1136 | <span class="return-status-badge @StatusReturClass(item.StatusRetur)">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Detail.cshtml | Baris 1137 | @StatusReturText(item.StatusRetur)
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Detail.cshtml | Baris 1165 | @if (Model.DapatRetur &&
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Detail.cshtml | Baris 1166 | !memilikiRetur &&
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Detail.cshtml | Baris 1167 | itemBolehAjukanRetur)
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Detail.cshtml | Baris 1169 | <div class="retur-action">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Detail.cshtml | Baris 1170 | <a asp-controller="Retur"
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Detail.cshtml | Baris 1173 | class="btn-retur">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Detail.cshtml | Baris 1181 | Ajukan Retur
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Detail.cshtml | Baris 1192 | !memilikiRetur &&
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Detail.cshtml | Baris 1195 | <small class="retur-cooldown-info">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Detail.cshtml | Baris 1197 | dilakukan besok, apabila masa retur 3 × 24 jam
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Detail.cshtml | Baris 1205 | <div class="retur-info">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Detail.cshtml | Baris 1206 | @if (memilikiRetur)
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Detail.cshtml | Baris 1209 | Pengajuan retur untuk pesanan ini sedang ditangani.
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Detail.cshtml | Baris 1212 | else if (!Model.DapatRetur)
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Detail.cshtml | Baris 1215 | Masa pengajuan retur 3 × 24 jam telah berakhir.
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Detail.cshtml | Baris 1221 | Masa pengajuan retur masih berlaku, tetapi
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Detail.cshtml | Baris 1242 | Batas pengajuan retur:
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Detail.cshtml | Baris 1243 | @Model.BatasRetur?.ToString("dd MMMM yyyy, HH:mm")
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Detail.cshtml | Baris 1309 | @if (!string.IsNullOrWhiteSpace(Model.StatusRetur))
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Detail.cshtml | Baris 1312 | <span class="info-label">Status retur</span>
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Detail.cshtml | Baris 1314 | <span class="return-status-badge @StatusReturClass(Model.StatusRetur)">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Detail.cshtml | Baris 1315 | @StatusReturText(Model.StatusRetur)
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Detail.cshtml | Baris 1362 | @if (Model.DapatDibatalkan && !memilikiRetur)
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Detail.cshtml | Baris 1438 | else if (memilikiRetur)
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Detail.cshtml | Baris 1442 | pesanan memiliki pengajuan retur yang belum ditolak.
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Index.cshtml | Baris 11 | int jumlahRetur = daftarPesanan.Count(x =>
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Index.cshtml | Baris 12 | !string.IsNullOrWhiteSpace(x.StatusRetur));
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Index.cshtml | Baris 16 | return (status ?? "").Trim().ToLowerInvariant() switch
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Index.cshtml | Baris 23 | "retur" => "Pengajuan Retur",
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Index.cshtml | Baris 34 | return (status ?? "").Trim().ToLowerInvariant() switch
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Index.cshtml | Baris 41 | "retur" => "returning",
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Index.cshtml | Baris 46 | string StatusReturText(string? status)
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Index.cshtml | Baris 48 | return (status ?? "").Trim().ToLowerInvariant() switch
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Index.cshtml | Baris 51 | "disetujui" => "Retur Disetujui",
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Index.cshtml | Baris 52 | "ditolak" => "Retur Ditolak",
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Index.cshtml | Baris 53 | "selesai" => "Retur Selesai",
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Index.cshtml | Baris 58 | string StatusReturClass(string? status)
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Index.cshtml | Baris 60 | return (status ?? "").Trim().ToLowerInvariant() switch
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Index.cshtml | Baris 62 | "diajukan" => "return-pending",
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Index.cshtml | Baris 63 | "disetujui" => "return-approved",
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Index.cshtml | Baris 64 | "ditolak" => "return-rejected",
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Index.cshtml | Baris 65 | "selesai" => "return-completed",
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Index.cshtml | Baris 66 | _ => "return-neutral"
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Index.cshtml | Baris 73 | return "/images/no-product.png";
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Index.cshtml | Baris 79 | return foto;
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Index.cshtml | Baris 82 | return foto;
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Index.cshtml | Baris 85 | return "/" + foto;
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Index.cshtml | Baris 87 | return "/uploads/produk/" + foto;
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Index.cshtml | Baris 416 | .sync-order-status.returning {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Index.cshtml | Baris 426 | /* STATUS RETUR */
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Index.cshtml | Baris 428 | .sync-order-return-status {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Index.cshtml | Baris 441 | .sync-order-return-status::before {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Index.cshtml | Baris 450 | .return-pending {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Index.cshtml | Baris 455 | .return-approved {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Index.cshtml | Baris 460 | .return-rejected {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Index.cshtml | Baris 465 | .return-completed {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Index.cshtml | Baris 470 | .return-neutral {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Index.cshtml | Baris 555 | .sync-order-product-return {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Index.cshtml | Baris 792 | .sync-order-return-status {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Index.cshtml | Baris 982 | <span class="sync-orders-tab-count">@(daftarPesanan.Count - jumlahRetur)</span>
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Index.cshtml | Baris 987 | data-filter="returns">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Index.cshtml | Baris 989 | <span class="sync-orders-tab-count">@jumlahRetur</span>
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Index.cshtml | Baris 1024 | bool memilikiPengajuanRetur =
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Index.cshtml | Baris 1025 | !string.IsNullOrWhiteSpace(item.StatusRetur);
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Index.cshtml | Baris 1028 | data-has-return="@(memilikiPengajuanRetur ? "true" : "false")">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Index.cshtml | Baris 1053 | @if (!string.IsNullOrWhiteSpace(item.StatusRetur))
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Index.cshtml | Baris 1055 | <span class="sync-order-return-status @StatusReturClass(item.StatusRetur)">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Index.cshtml | Baris 1056 | @StatusReturText(item.StatusRetur)
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Index.cshtml | Baris 1090 | @if (!string.IsNullOrWhiteSpace(produk.StatusRetur))
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Index.cshtml | Baris 1092 | <div class="sync-order-product-return">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Index.cshtml | Baris 1093 | <span class="sync-order-return-status @StatusReturClass(produk.StatusRetur)">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Index.cshtml | Baris 1094 | @StatusReturText(produk.StatusRetur)
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Index.cshtml | Baris 1196 | return;
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Index.cshtml | Baris 1205 | const memilikiRetur =
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Index.cshtml | Baris 1206 | card.dataset.hasReturn === "true";
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Index.cshtml | Baris 1211 | tampil = !memilikiRetur;
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Index.cshtml | Baris 1213 | else if (filter === "returns") {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Index.cshtml | Baris 1214 | tampil = memilikiRetur;
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\PesananSaya\Index.cshtml | Baris 1234 | if (filter === "returns") {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Produk\Detail.cshtml | Baris 752 | @if (User.Identity?.IsAuthenticated == true &&
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Produk\Detail.cshtml | Baris 753 | User.IsInRole("user"))
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Produk\Detail.cshtml | Baris 831 | else if (User.Identity?.IsAuthenticated != true)
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Produk\Detail.cshtml | Baris 916 | return;
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Produk\Index.cshtml | Baris 12 | return Url.Content("~/images/no-image.png");
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Produk\Index.cshtml | Baris 18 | return foto;
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Produk\Index.cshtml | Baris 21 | return Url.Content(foto);
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Produk\Index.cshtml | Baris 24 | return foto;
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Produk\Index.cshtml | Baris 27 | return "/" + foto;
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Produk\Index.cshtml | Baris 29 | return Url.Content("~/uploads/produk/" + foto);
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Produk\Index.cshtml | Baris 34 | return harga.ToString(
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Profil\Edit.cshtml | Baris 492 | <label asp-for="Username"></label>
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Profil\Edit.cshtml | Baris 493 | <input asp-for="Username"
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Profil\Edit.cshtml | Baris 495 | placeholder="Masukkan username"
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Profil\Edit.cshtml | Baris 496 | autocomplete="username" />
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Profil\Edit.cshtml | Baris 498 | <span asp-validation-for="Username"
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Profil\Edit.cshtml | Baris 558 | return;
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Profil\Edit.cshtml | Baris 565 | return;
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Profil\Edit.cshtml | Baris 572 | return;
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Profil\Index.cshtml | Baris 19 | var username = string.IsNullOrWhiteSpace(Model.Username) ? "-" : Model.Username;
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Profil\Index.cshtml | Baris 599 | <p>@@@username</p>
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Profil\Index.cshtml | Baris 636 | <span>Username</span>
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Profil\Index.cshtml | Baris 637 | <strong>@@@username</strong>
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Profil\Index.cshtml | Baris 706 | onsubmit="return confirm('Apakah Anda yakin ingin keluar dari akun user ini?');">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Ajukan.cshtml | Baris 2 | @model TokoMusik.Web.Models.AjukanReturViewModel
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Ajukan.cshtml | Baris 5 | ViewData["Title"] = "Ajukan Retur";
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Ajukan.cshtml | Baris 9 | .return-form-page {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Ajukan.cshtml | Baris 21 | .return-form-page * {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Ajukan.cshtml | Baris 25 | .return-form-hero {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Ajukan.cshtml | Baris 36 | .return-form-hero::before,
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Ajukan.cshtml | Baris 37 | .return-form-hero::after {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Ajukan.cshtml | Baris 45 | .return-form-hero::before {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Ajukan.cshtml | Baris 52 | .return-form-hero::after {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Ajukan.cshtml | Baris 59 | .return-form-back {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Ajukan.cshtml | Baris 73 | .return-form-back:hover {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Ajukan.cshtml | Baris 77 | .return-form-back svg {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Ajukan.cshtml | Baris 82 | .return-form-hero-content {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Ajukan.cshtml | Baris 87 | .return-form-eyebrow {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Ajukan.cshtml | Baris 98 | .return-form-eyebrow::before {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Ajukan.cshtml | Baris 107 | .return-form-hero h1 {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Ajukan.cshtml | Baris 115 | .return-form-hero p {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Ajukan.cshtml | Baris 123 | .return-form-card {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Ajukan.cshtml | Baris 131 | .return-form-card-header {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Ajukan.cshtml | Baris 136 | .return-form-card-header h2 {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Ajukan.cshtml | Baris 143 | .return-form-card-header p {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Ajukan.cshtml | Baris 150 | .return-form-body {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Ajukan.cshtml | Baris 154 | .return-product-info {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Ajukan.cshtml | Baris 165 | .return-product-icon {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Ajukan.cshtml | Baris 177 | .return-product-icon svg {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Ajukan.cshtml | Baris 182 | .return-product-details {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Ajukan.cshtml | Baris 187 | .return-product-label {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Ajukan.cshtml | Baris 197 | .return-product-details strong {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Ajukan.cshtml | Baris 206 | .return-product-details small {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Ajukan.cshtml | Baris 211 | .return-product-quantity {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Ajukan.cshtml | Baris 218 | .return-product-quantity span {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Ajukan.cshtml | Baris 226 | .return-product-quantity strong {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Ajukan.cshtml | Baris 232 | .return-info-alert {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Ajukan.cshtml | Baris 246 | .return-info-alert svg {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Ajukan.cshtml | Baris 253 | .return-form-validation {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Ajukan.cshtml | Baris 263 | .return-form-group {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Ajukan.cshtml | Baris 267 | .return-form-group label {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Ajukan.cshtml | Baris 275 | .return-required {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Ajukan.cshtml | Baris 279 | .return-form-page .form-control {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Ajukan.cshtml | Baris 292 | .return-form-page .form-control:focus {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Ajukan.cshtml | Baris 298 | .return-form-page textarea.form-control {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Ajukan.cshtml | Baris 304 | .return-form-page input[type="file"].form-control {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Ajukan.cshtml | Baris 310 | .return-form-page input[type="file"]::file-selector-button {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Ajukan.cshtml | Baris 322 | .return-form-page input[type="file"]::file-selector-button:hover {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Ajukan.cshtml | Baris 326 | .return-field-error {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Ajukan.cshtml | Baris 333 | .return-help {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Ajukan.cshtml | Baris 343 | .return-help svg {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Ajukan.cshtml | Baris 350 | .return-form-divider {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Ajukan.cshtml | Baris 356 | .return-form-actions {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Ajukan.cshtml | Baris 364 | .return-submit {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Ajukan.cshtml | Baris 381 | .return-submit:hover {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Ajukan.cshtml | Baris 387 | .return-submit svg {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Ajukan.cshtml | Baris 392 | .return-cancel {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Ajukan.cshtml | Baris 408 | .return-cancel:hover {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Ajukan.cshtml | Baris 414 | .return-form-page {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Ajukan.cshtml | Baris 418 | .return-form-hero {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Ajukan.cshtml | Baris 423 | .return-form-card {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Ajukan.cshtml | Baris 427 | .return-form-card-header {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Ajukan.cshtml | Baris 431 | .return-form-body {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Ajukan.cshtml | Baris 435 | .return-product-info {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Ajukan.cshtml | Baris 441 | .return-product-quantity {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Ajukan.cshtml | Baris 449 | .return-product-quantity span {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Ajukan.cshtml | Baris 454 | .return-form-actions {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Ajukan.cshtml | Baris 458 | .return-submit,
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Ajukan.cshtml | Baris 459 | .return-cancel {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Ajukan.cshtml | Baris 465 | <div class="return-form-page">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Ajukan.cshtml | Baris 467 | <section class="return-form-hero">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Ajukan.cshtml | Baris 468 | <a asp-action="Index" class="return-form-back">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Ajukan.cshtml | Baris 474 | Kembali ke Retur Produk
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Ajukan.cshtml | Baris 477 | <div class="return-form-hero-content">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Ajukan.cshtml | Baris 478 | <span class="return-form-eyebrow">SYNCORA RETURN SERVICE</span>
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Ajukan.cshtml | Baris 479 | <h1>Ajukan Retur</h1>
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Ajukan.cshtml | Baris 487 | <section class="return-form-card">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Ajukan.cshtml | Baris 489 | <div class="return-form-card-header">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Ajukan.cshtml | Baris 490 | <h2>Formulir Pengajuan Retur</h2>
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Ajukan.cshtml | Baris 491 | <p>Pastikan informasi produk dan alasan retur sudah sesuai sebelum dikirim.</p>
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Ajukan.cshtml | Baris 494 | <div class="return-form-body">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Ajukan.cshtml | Baris 496 | <div class="return-product-info">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Ajukan.cshtml | Baris 497 | <div class="return-product-icon">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Ajukan.cshtml | Baris 506 | <div class="return-product-details">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Ajukan.cshtml | Baris 507 | <span class="return-product-label">Produk yang akan diretur</span>
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Ajukan.cshtml | Baris 512 | <div class="return-product-quantity">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Ajukan.cshtml | Baris 513 | <span>Jumlah maksimal retur</span>
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Ajukan.cshtml | Baris 518 | <div class="return-info-alert">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Ajukan.cshtml | Baris 526 | Pengajuan retur hanya dapat dilakukan maksimal <strong>3 × 24 jam</strong>
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Ajukan.cshtml | Baris 538 | class="return-form-validation"></div>
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Ajukan.cshtml | Baris 540 | <div class="return-form-group">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Ajukan.cshtml | Baris 542 | Jumlah Produk <span class="return-required">*</span>
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Ajukan.cshtml | Baris 551 | <span asp-validation-for="Jumlah" class="return-field-error"></span>
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Ajukan.cshtml | Baris 554 | <div class="return-form-group">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Ajukan.cshtml | Baris 556 | Alasan Retur <span class="return-required">*</span>
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Ajukan.cshtml | Baris 564 | <span asp-validation-for="Alasan" class="return-field-error"></span>
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Ajukan.cshtml | Baris 567 | <div class="return-form-group">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Ajukan.cshtml | Baris 569 | Foto Bukti Retur <span class="return-required">*</span>
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Ajukan.cshtml | Baris 577 | <span asp-validation-for="FotoBukti" class="return-field-error"></span>
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Ajukan.cshtml | Baris 579 | <div class="return-help">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Ajukan.cshtml | Baris 590 | <div class="return-form-divider"></div>
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Ajukan.cshtml | Baris 592 | <div class="return-form-actions">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Ajukan.cshtml | Baris 593 | <a asp-action="Index" class="return-cancel">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Ajukan.cshtml | Baris 597 | <button type="submit" class="return-submit">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 2 | @model TokoMusik.Web.Models.ReturViewModel
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 5 | ViewData["Title"] = "Retur Produk";
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 7 | var totalProdukDapatDiretur = Model.ProdukDapatDiretur?.Count ?? 0;
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 8 | var totalPengajuan = Model.DaftarRetur?.Count ?? 0;
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 9 | var totalMenunggu = Model.DaftarRetur?.Count(x => x.Status == "diajukan") ?? 0;
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 10 | var totalSelesai = Model.DaftarRetur?.Count(x => x.Status == "selesai") ?? 0;
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 14 | .return-index-page {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 27 | .return-index-page * {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 31 | .return-hero {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 46 | .return-hero::before,
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 47 | .return-hero::after {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 55 | .return-hero::before {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 62 | .return-hero::after {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 69 | .return-hero-content {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 74 | .return-hero-eyebrow {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 86 | .return-hero-eyebrow::before {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 95 | .return-hero h1 {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 103 | .return-hero p {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 111 | .return-hero-action {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 130 | .return-hero-action:hover {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 136 | .return-hero-action svg {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 141 | .return-alert {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 153 | .return-alert svg {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 160 | .return-alert-success {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 166 | .return-alert-error {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 172 | .return-summary-grid {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 179 | .return-summary-card {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 191 | .return-summary-icon {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 203 | .return-summary-icon svg {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 208 | .return-summary-card:nth-child(2) .return-summary-icon {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 213 | .return-summary-card:nth-child(3) .return-summary-icon {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 218 | .return-summary-card:nth-child(4) .return-summary-icon {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 223 | .return-summary-label {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 231 | .return-summary-value {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 239 | .return-section {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 248 | .return-section-header {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 257 | .return-section-heading h2 {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 264 | .return-section-heading p {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 271 | .return-section-count {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 285 | .return-section-count svg {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 290 | .return-table-wrap {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 295 | .return-table {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 302 | .return-table thead th {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 314 | .return-table tbody td {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 323 | .return-table tbody tr:last-child td {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 327 | .return-table tbody tr {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 331 | .return-table tbody tr:hover {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 335 | .return-product-name {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 342 | .return-product-code {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 347 | .return-order-id {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 353 | .return-quantity {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 358 | .return-table-date {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 364 | .return-action-btn {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 381 | .return-action-btn:hover {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 387 | .return-action-btn svg {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 392 | .return-status {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 423 | .return-photo-link {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 434 | .return-photo-link:hover {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 439 | .return-photo-link svg {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 444 | .return-result {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 451 | .return-result-success {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 456 | .return-result-danger {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 461 | .return-empty {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 466 | .return-empty-icon {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 478 | .return-empty-icon svg {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 483 | .return-empty strong {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 490 | .return-empty span {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 495 | .return-section-note {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 505 | .return-summary-grid {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 511 | .return-index-page {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 515 | .return-hero {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 522 | .return-hero-action {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 526 | .return-summary-grid {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 530 | .return-summary-card {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 536 | .return-summary-icon {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 542 | .return-summary-icon svg {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 547 | .return-summary-label {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 551 | .return-summary-value {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 555 | .return-section {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 559 | .return-section-header {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 565 | .return-table thead th,
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 566 | .return-table tbody td {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 573 | .return-index-page {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 578 | .return-summary-card {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 585 | <div class="return-index-page">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 587 | <section class="return-hero">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 588 | <div class="return-hero-content">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 589 | <span class="return-hero-eyebrow">SYNCORA CUSTOMER SERVICE</span>
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 590 | <h1>Retur Produk</h1>
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 592 | Pantau pengajuan pengembalian produk dan ajukan retur apabila
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 599 | class="return-hero-action">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 611 | <div class="return-alert return-alert-success" role="alert">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 623 | <div class="return-alert return-alert-error" role="alert">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 634 | <section class="return-summary-grid">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 635 | <div class="return-summary-card">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 636 | <div class="return-summary-icon">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 645 | <span class="return-summary-label">Produk Bisa Diretur</span>
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 646 | <strong class="return-summary-value">@totalProdukDapatDiretur</strong>
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 650 | <div class="return-summary-card">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 651 | <div class="return-summary-icon">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 663 | <span class="return-summary-label">Total Pengajuan</span>
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 664 | <strong class="return-summary-value">@totalPengajuan</strong>
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 668 | <div class="return-summary-card">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 669 | <div class="return-summary-icon">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 677 | <span class="return-summary-label">Menunggu Keputusan</span>
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 678 | <strong class="return-summary-value">@totalMenunggu</strong>
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 682 | <div class="return-summary-card">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 683 | <div class="return-summary-icon">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 691 | <span class="return-summary-label">Retur Selesai</span>
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 692 | <strong class="return-summary-value">@totalSelesai</strong>
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 697 | <section class="return-section">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 698 | <div class="return-section-header">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 699 | <div class="return-section-heading">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 700 | <h2>Produk yang Dapat Diretur</h2>
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 703 | batas waktu pengajuan retur.
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 707 | <span class="return-section-count">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 712 | @totalProdukDapatDiretur Produk
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 716 | @if (Model.ProdukDapatDiretur.Any())
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 718 | <div class="return-table-wrap">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 719 | <table class="return-table">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 726 | <th>Sisa Retur</th>
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 731 | @foreach (var item in Model.ProdukDapatDiretur)
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 735 | <span class="return-product-name">@item.NamaProduk</span>
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 736 | <span class="return-product-code">@item.KodeProduk</span>
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 739 | <span class="return-order-id">#@item.IdPemesanan</span>
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 741 | <td class="return-table-date">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 746 | <span class="return-quantity">@item.SisaJumlah</span>
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 751 | class="return-action-btn">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 757 | Ajukan Retur
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 768 | <div class="return-empty">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 769 | <div class="return-empty-icon">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 777 | <strong>Belum ada produk yang dapat diretur</strong>
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 780 | pengajuan retur 3 × 24 jam.
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 785 | <div class="return-section-note">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 786 | Pengajuan retur hanya dapat dilakukan maksimal 3 × 24 jam sejak barang diterima.
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 790 | <section class="return-section">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 791 | <div class="return-section-header">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 792 | <div class="return-section-heading">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 793 | <h2>Riwayat Pengajuan Retur</h2>
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 800 | <span class="return-section-count">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 814 | @if (Model.DaftarRetur.Any())
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 816 | <div class="return-table-wrap">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 817 | <table class="return-table">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 831 | @foreach (var item in Model.DaftarRetur)
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 834 | <td class="return-table-date">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 836 | ?? item.TanggalReturn.ToString("dd MMM yyyy"))
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 839 | <span class="return-product-name">@item.NamaProduk</span>
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 840 | <span class="return-product-code">@item.KodeProduk</span>
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 843 | <span class="return-order-id">#@item.IdPemesanan</span>
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 855 | class="return-photo-link">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 871 | <span class="return-status status-@item.Status">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 876 | <div class="return-result">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 881 | <span class="return-result-success">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 893 | <span class="return-result-danger">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 927 | <div class="return-empty">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 928 | <div class="return-empty-icon">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 939 | <strong>Belum ada pengajuan retur</strong>
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Retur\Index.cshtml | Baris 940 | <span>Pengajuan retur yang kamu buat akan ditampilkan di bagian ini.</span>
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Shared\_CustomerNavigation.cshtml | Baris 2 | @if (User.Identity?.IsAuthenticated == true && User.IsInRole("user"))
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Shared\_CustomerNavigation.cshtml | Baris 64 | return string.Equals(currentController, controller, StringComparison.OrdinalIgnoreCase)
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Shared\_Layout.cshtml | Baris 22 | var fotoNavbar = User.FindFirst("FotoProfil")?.Value;
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Shared\_Layout.cshtml | Baris 23 | var usernameNavbar = User.Identity?.Name ?? "S";
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Shared\_Layout.cshtml | Baris 24 | var inisialNavbar = string.IsNullOrWhiteSpace(usernameNavbar)
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Shared\_Layout.cshtml | Baris 26 | : usernameNavbar.Substring(0, 1).ToUpper();
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Shared\_Layout.cshtml | Baris 32 | var jenisAkun = User.IsInRole("admin") ? "admin" : "user";
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Shared\_Layout.cshtml | Baris 52 | @if (User.Identity?.IsAuthenticated == true)
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Shared\_Layout.cshtml | Baris 54 | @if (User.IsInRole("user"))
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Shared\_Layout.cshtml | Baris 72 | @if (User.IsInRole("admin"))
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Shared\_Layout.cshtml | Baris 84 | <a asp-controller="AdminRetur" asp-action="Index">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Shared\_Layout.cshtml | Baris 86 | <span>Manajemen Retur</span>
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Shared\_Layout.cshtml | Baris 92 | @if (User.Identity?.IsAuthenticated == true)
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Shared\_Layout.cshtml | Baris 99 | onsubmit="return confirm('Apakah Anda yakin ingin keluar dari akun @jenisAkun ini?');">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Shared\_Layout.cshtml | Baris 114 | @if (User.IsInRole("user"))
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Shared\_Layout.cshtml | Baris 220 | @if (User.Identity?.IsAuthenticated == true)
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Shared\_Layout.cshtml | Baris 222 | @if (User.IsInRole("user"))
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Shared\_Layout.cshtml | Baris 242 | @if (User.IsInRole("admin"))
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Shared\_Layout.cshtml | Baris 256 | <a asp-controller="AdminRetur" asp-action="Index">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Shared\_Layout.cshtml | Baris 258 | Manajemen Retur
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Ulasan\Index.cshtml | Baris 2 | @model TokoMusik.Web.Models.UlasanHalamanViewModel
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Ulasan\Index.cshtml | Baris 5 | ViewData["Title"] = "Ulasan Produk";
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Ulasan\Index.cshtml | Baris 11 | <h2>Ulasan Produk</h2>
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Ulasan\Index.cshtml | Baris 87 | Kirim Ulasan
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Ulasan\Index.cshtml | Baris 98 | <h4>Riwayat Ulasan Saya</h4>
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Ulasan\Index.cshtml | Baris 100 | @if (Model.RiwayatUlasan == null ||
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Ulasan\Index.cshtml | Baris 101 | !Model.RiwayatUlasan.Any())
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Ulasan\Index.cshtml | Baris 104 | Kamu belum pernah memberikan ulasan.
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Ulasan\Index.cshtml | Baris 120 | @foreach (var ulasan in Model.RiwayatUlasan)
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Ulasan\Index.cshtml | Baris 123 | <td><strong>@ulasan.NamaProduk</strong></td>
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Ulasan\Index.cshtml | Baris 126 | @string.Concat(Enumerable.Repeat("?", ulasan.Rating))
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Ulasan\Index.cshtml | Baris 129 | (@ulasan.Rating/5)
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Ulasan\Index.cshtml | Baris 132 | <td>@(string.IsNullOrWhiteSpace(ulasan.Komentar) ? "-" : ulasan.Komentar)</td>
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\Ulasan\Index.cshtml | Baris 133 | <td>@ulasan.TglUlasan.ToString("dd MMM yyyy")</td>
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 15 | return normalized switch
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 37 | return normalized switch
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 54 | .sync-user-dashboard {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 67 | .sync-user-dashboard * {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 71 | .sync-user-container {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 77 | .sync-user-hero {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 85 | .sync-user-hero::before,
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 86 | .sync-user-hero::after {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 94 | .sync-user-hero::before {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 101 | .sync-user-hero::after {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 108 | .sync-user-hero-content {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 117 | .sync-user-eyebrow {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 128 | .sync-user-eyebrow::before {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 135 | .sync-user-hero h1 {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 143 | .sync-user-hero h1 span {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 147 | .sync-user-hero p {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 155 | .sync-user-hero-decoration {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 168 | .sync-user-hero-decoration svg {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 174 | .sync-user-main {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 178 | .sync-user-section-label {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 187 | .sync-user-stats {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 194 | .sync-user-stat-card {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 204 | .sync-user-stat-card:hover {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 209 | .sync-user-stat-top {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 217 | .sync-user-stat-title {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 223 | .sync-user-stat-icon {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 234 | .sync-user-stat-icon svg {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 239 | .sync-user-stat-icon.purple {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 244 | .sync-user-stat-icon.orange {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 249 | .sync-user-stat-value {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 259 | .sync-user-stat-value.contact {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 263 | .sync-user-stat-description {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 270 | .sync-user-quick-actions {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 277 | .sync-user-quick-card {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 290 | .sync-user-quick-card:hover {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 296 | .sync-user-quick-icon {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 307 | .sync-user-quick-icon svg {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 312 | .sync-user-quick-text {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 317 | .sync-user-quick-text strong {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 324 | .sync-user-quick-text span {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 331 | .sync-user-quick-arrow {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 338 | .sync-user-history {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 346 | .sync-user-history-header {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 355 | .sync-user-history-heading h2 {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 362 | .sync-user-history-heading p {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 368 | .sync-user-order-count {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 378 | .sync-user-history-action {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 389 | .sync-user-history-action:hover {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 393 | .sync-user-table-wrapper {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 398 | .sync-user-table {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 404 | .sync-user-table thead {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 408 | .sync-user-table th {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 419 | .sync-user-table td {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 427 | .sync-user-table tbody tr {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 431 | .sync-user-table tbody tr:hover {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 435 | .sync-user-order-id {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 440 | .sync-user-total {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 447 | .sync-user-status {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 458 | .sync-user-status::before {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 466 | .sync-user-status.waiting {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 471 | .sync-user-status.paid {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 476 | .sync-user-status.process {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 481 | .sync-user-status.shipping {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 486 | .sync-user-status.complete {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 491 | .sync-user-status.cancelled {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 496 | .sync-user-status.default {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 502 | .sync-user-status-guide {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 508 | .sync-user-status-guide h3 {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 515 | .sync-user-guide-list {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 521 | .sync-user-guide-item {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 529 | .sync-user-guide-dot {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 536 | .sync-user-guide-dot.waiting { background: #d99b36; }
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 537 | .sync-user-guide-dot.paid { background: #218052; }
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 538 | .sync-user-guide-dot.process { background: #426bb1; }
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 539 | .sync-user-guide-dot.shipping { background: #7958b5; }
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 540 | .sync-user-guide-dot.complete { background: #187344; }
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 541 | .sync-user-guide-dot.cancelled { background: #bd4b4b; }
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 544 | .sync-user-empty {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 549 | .sync-user-empty-icon {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 560 | .sync-user-empty-icon svg {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 565 | .sync-user-empty strong {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 572 | .sync-user-empty span {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 577 | .sync-user-empty a {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 589 | .sync-user-empty a:hover {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 595 | .sync-user-stats {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 599 | .sync-user-stat-card:last-child {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 605 | .sync-user-container {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 609 | .sync-user-hero {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 613 | .sync-user-hero-content {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 617 | .sync-user-hero h1 {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 621 | .sync-user-hero p {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 625 | .sync-user-hero-decoration {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 631 | .sync-user-hero-decoration svg {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 636 | .sync-user-main {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 640 | .sync-user-stats {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 646 | .sync-user-stat-card,
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 647 | .sync-user-stat-card:last-child {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 652 | .sync-user-stat-top {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 656 | .sync-user-stat-value {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 660 | .sync-user-stat-value.contact {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 664 | .sync-user-quick-actions {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 670 | .sync-user-quick-card {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 674 | .sync-user-history-header {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 681 | .sync-user-history-heading h2 {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 685 | .sync-user-table th,
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 686 | .sync-user-table td {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 690 | .sync-user-status-guide {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 696 | .sync-user-hero-decoration {
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 702 | <div class="sync-user-dashboard">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 705 | <section class="sync-user-hero">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 706 | <div class="sync-user-container sync-user-hero-content">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 709 | <div class="sync-user-eyebrow">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 724 | <div class="sync-user-hero-decoration">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 737 | <main class="sync-user-container sync-user-main">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 740 | <div class="sync-user-section-label">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 744 | <section class="sync-user-stats">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 746 | <article class="sync-user-stat-card">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 747 | <div class="sync-user-stat-top">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 748 | <span class="sync-user-stat-title">Total Pesanan</span>
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 750 | <div class="sync-user-stat-icon">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 760 | <strong class="sync-user-stat-value">@totalPesanan</strong>
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 761 | <div class="sync-user-stat-description">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 766 | <article class="sync-user-stat-card">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 767 | <div class="sync-user-stat-top">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 768 | <span class="sync-user-stat-title">Email Akun</span>
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 770 | <div class="sync-user-stat-icon purple">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 780 | <strong class="sync-user-stat-value contact">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 783 | <div class="sync-user-stat-description">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 788 | <article class="sync-user-stat-card">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 789 | <div class="sync-user-stat-top">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 790 | <span class="sync-user-stat-title">Nomor Telepon</span>
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 792 | <div class="sync-user-stat-icon orange">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 802 | <strong class="sync-user-stat-value contact">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 805 | <div class="sync-user-stat-description">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 813 | <div class="sync-user-section-label">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 817 | <section class="sync-user-quick-actions">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 819 | <a href="/Produk" class="sync-user-quick-card">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 820 | <div class="sync-user-quick-icon">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 829 | <div class="sync-user-quick-text">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 834 | <span class="sync-user-quick-arrow">?</span>
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 837 | <a href="/PesananSaya" class="sync-user-quick-card">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 838 | <div class="sync-user-quick-icon">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 847 | <div class="sync-user-quick-text">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 852 | <span class="sync-user-quick-arrow">?</span>
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 858 | <section class="sync-user-history">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 860 | <div class="sync-user-history-header">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 861 | <div class="sync-user-history-heading">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 867 | <a href="/PesananSaya" class="sync-user-history-action">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 872 | <span class="sync-user-order-count">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 877 | <div class="sync-user-table-wrapper">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 878 | <table class="sync-user-table">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 897 | <span class="sync-user-order-id">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 906 | <td class="sync-user-total">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 913 | <span class="sync-user-status @GetStatusClass(status)"
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 924 | <td colspan="4" class="sync-user-empty">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 925 | <div class="sync-user-empty-icon">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 952 | <div class="sync-user-status-guide">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 955 | <div class="sync-user-guide-list">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 956 | <span class="sync-user-guide-item">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 957 | <i class="sync-user-guide-dot waiting"></i>
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 961 | <span class="sync-user-guide-item">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 962 | <i class="sync-user-guide-dot paid"></i>
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 966 | <span class="sync-user-guide-item">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 967 | <i class="sync-user-guide-dot process"></i>
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 971 | <span class="sync-user-guide-item">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 972 | <i class="sync-user-guide-dot shipping"></i>
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 976 | <span class="sync-user-guide-item">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 977 | <i class="sync-user-guide-dot complete"></i>
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 981 | <span class="sync-user-guide-item">
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Views\User\Index.cshtml | Baris 982 | <i class="sync-user-guide-dot cancelled"></i>
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\appsettings.json | Baris 3 | "DefaultConnection": "Server=localhost;Port=3306;Database=db_toko_musik;User ID=app_musik;Password=billy123;Connection Timeout=30;CharSet=utf8mb4;"
+C:\Users\BILLY\source\repos\FinalProject - Syncora\TokoMusik.Web\Program.cs | Baris 49 | app.UseRouting();
